@@ -1,0 +1,6 @@
+{
+  "name": "SmartPark",
+  "description": "SmartPark – Smart Parking Management System. Discover nearby parking spaces across Kathmandu Valley, compare rates, and reserve your spot in seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
